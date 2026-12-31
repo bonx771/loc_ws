@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<launch>
+  <!--
+    system_campus_outdoor.launch với định vị trên bản đồ SLAM, KHÔNG cần vị trí đầu.
+
+    Chủ của TF:
+      mapLocalization: map -> odom   (thay cho TF tĩnh)
+      EKF bánh xe/IMU: odom -> base_link
+
+    Lệnh vận tốc được bật sẵn: xe CHẠY khi bấm R trong RViz (hoặc START qua
+    /mission/command). Chưa có nhiệm vụ thì xe đứng yên.
+    Chỉ quan sát, không cho xe chạy:  command_output_enabled:=false
+  -->
+  <!--
+    Bản đồ: mặc định là lần quét MỚI NHẤT. helios_slam trỏ maps/latest vào thư mục vừa
+    lưu mỗi khi quét xong. Bản 3D, bản 2D và cache luôn lấy từ cùng một thư mục.
+    Dùng lần quét khác:  map_dir:=<đường dẫn đầy đủ tới maps/helios_<ngày>_<giờ>>
+  -->
+  <arg name="map_dir" default="$(find velicle_outdoor)/maps/latest"/>
+  <arg name="map_file" default="$(arg map_dir)/pointcloud.ply"/>
+  <arg name="map_2D_file" default="$(arg map_dir)/map_2D.yaml"/>
+  <!-- Tự tạo ở lần chạy đầu với mỗi map. -->
+  <arg name="map_cache" default="$(arg map_dir)/localization.bin"/>
+  <arg name="config_file" default="$(find map_localization)/config/localization.yaml"/>
+  <arg name="command_output_enabled" default="true"/>
+
+  <arg name="use_sim_time" default="false"/>
+  <arg name="run_lidar" default="true"/>
+  <arg name="run_local_odom_imu" default="true"/>
+  <arg name="run_imu_driver" default="true"/>
+  <arg name="run_saved_map_visualization" default="true"/>
+  <arg name="run_map_2D" default="true"/>
+  <arg name="run_rviz" default="true"/>
+
+  <include file="$(find velicle_outdoor)/launch/system_campus_outdoor.launch">
+    <arg name="publish_map_to_odom_static" value="false"/>
+    <!-- KI-01: bù z theo địa hình lẫn frame map và odom. Độ cao lấy từ bản đồ. -->
+    <arg name="adjust_z_from_terrain" value="false"/>
+    <arg name="overall_map_file" value="$(arg map_file)"/>
+    <arg name="map_2D_file" value="$(arg map_2D_file)"/>
+    <arg name="command_output_enabled" value="$(arg command_output_enabled)"/>
+    <arg name="use_sim_time" value="$(arg use_sim_time)"/>
+    <arg name="run_lidar" value="$(arg run_lidar)"/>
+    <arg name="run_local_odom_imu" value="$(arg run_local_odom_imu)"/>
+    <arg name="run_imu_driver" value="$(arg run_imu_driver)"/>
+    <arg name="run_saved_map_visualization" value="$(arg run_saved_map_visualization)"/>
+    <arg name="run_map_2D" value="$(arg run_map_2D)"/>
+    <arg name="run_rviz" value="$(arg run_rviz)"/>
+  </include>
+
+  <!-- required: không có map -> odom thì không được chạy tiếp. -->
+  <node pkg="map_localization" type="mapLocalization" name="mapLocalization" output="screen" required="true">
+    <param name="config_file" value="$(arg config_file)"/>
+    <param name="map_file" value="$(arg map_file)"/>
+    <param name="map_cache" value="$(arg map_cache)"/>
+    <param name="cloud_topic" value="/rslidar_points"/>
+    <param name="imu_topic" value="/imu/data_new"/>
+    <!-- Chỉ đọc khi config có robot/use_wheels: true. Mặc định: LiDAR + IMU. -->
+    <param name="wheel_topic" value="/warthog_velocity_controller/odom"/>
+    <param name="match_rate" value="10.0"/>
+    <param name="tf_lead" value="0.20"/>
+    <param name="max_linear_rate" value="0.30"/>
+    <param name="max_yaw_rate" value="5.0"/>
+  </node>
+</launch>

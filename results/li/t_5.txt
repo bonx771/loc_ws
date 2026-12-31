@@ -1,0 +1,13 @@
+Note: Google Test filter = *SilentImu*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from Inputs/DriveWith
+[ RUN      ] Inputs/DriveWith.SurvivesASilentImu/LidarImu
+[       OK ] Inputs/DriveWith.SurvivesASilentImu/LidarImu (41872 ms)
+[ RUN      ] Inputs/DriveWith.SurvivesASilentImu/LidarImuWheels
+[       OK ] Inputs/DriveWith.SurvivesASilentImu/LidarImuWheels (25597 ms)
+[----------] 2 tests from Inputs/DriveWith (67470 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (67470 ms total)
+[  PASSED  ] 2 tests.

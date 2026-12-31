@@ -1,0 +1,34 @@
+Note: Google Test filter = Map.*:Search.*:Clock.*:Drive.*
+[==========] Running 8 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from Map
+[ RUN      ] Map.GroundNormalsAndPlaces
+[       OK ] Map.GroundNormalsAndPlaces (6182 ms)
+[----------] 1 test from Map (6182 ms total)
+
+[----------] 5 tests from Search
+[ RUN      ] Search.FindsAnyPlaceAndHeadingWithoutAGuess
+[       OK ] Search.FindsAnyPlaceAndHeadingWithoutAGuess (9383 ms)
+[ RUN      ] Search.ObjectsThatAreNotOnTheMap
+[       OK ] Search.ObjectsThatAreNotOnTheMap (1499 ms)
+[ RUN      ] Search.RefusesSymmetricSurroundings
+[       OK ] Search.RefusesSymmetricSurroundings (3584 ms)
+[ RUN      ] Search.RefusesCorridorAndOpenField
+[       OK ] Search.RefusesCorridorAndOpenField (11525 ms)
+[ RUN      ] Search.RefusesAPlaceOutsideOfTheMap
+[       OK ] Search.RefusesAPlaceOutsideOfTheMap (9068 ms)
+[----------] 5 tests from Search (35061 ms total)
+
+[----------] 1 test from Drive
+[ RUN      ] Drive.WheelsAreOffByDefault
+[       OK ] Drive.WheelsAreOffByDefault (82 ms)
+[----------] 1 test from Drive (82 ms total)
+
+[----------] 1 test from Clock
+[ RUN      ] Clock.EvensOutTheTimesOfTheImu
+[       OK ] Clock.EvensOutTheTimesOfTheImu (5 ms)
+[----------] 1 test from Clock (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 4 test suites ran. (41330 ms total)
+[  PASSED  ] 8 tests.

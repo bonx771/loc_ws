@@ -1,0 +1,13 @@
+Note: Google Test filter = *Loses*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from Inputs/DriveWith
+[ RUN      ] Inputs/DriveWith.LosesAndFindsItselfAgain/LidarImu
+[       OK ] Inputs/DriveWith.LosesAndFindsItselfAgain/LidarImu (57352 ms)
+[ RUN      ] Inputs/DriveWith.LosesAndFindsItselfAgain/LidarImuWheels
+[       OK ] Inputs/DriveWith.LosesAndFindsItselfAgain/LidarImuWheels (34152 ms)
+[----------] 2 tests from Inputs/DriveWith (91505 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (91505 ms total)
+[  PASSED  ] 2 tests.

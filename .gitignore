@@ -1,0 +1,25 @@
+# Dữ liệu ghi từ xe: mỗi file > 1 GB, GitHub chặn file trên 100 MB
+bags/
+*.bag
+
+# Sinh ra khi build
+build/
+devel/
+build_tools/
+build.log
+.catkin_workspace
+
+# Môi trường Python
+venv/
+__pycache__/
+*.pyc
+
+# Thư viện ngoài: phiên bản ở deps/VERSIONS.txt, cách build ở deps/build.sh
+deps/src/
+deps/build/
+deps/install/
+deps/build.log
+
+# Bản đồ tạm dựng lại được từ bag
+results/**/*.bin
+results/**/*.ply

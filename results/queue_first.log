@@ -1,0 +1,31 @@
+### 14:54:46 ~/loc_ws/b.sh
+### exit 1
+### 14:55:15 source ~/loc_ws/env.sh; for t in TracksWithin SurvivesAJump SurvivesAFour SurvivesASilent LosesAnd; do (OMP_NUM_THREADS=2 timeout 200 $T/map_localization_test --gtest_filter="Drive.$t*" 2>&1 | grep -E "Failure|OK|FAILED  |xception|Which|actual|usable|worst|final|recovered") & done; wait
+[       OK ] Drive.SurvivesAFourMetreJump (41222 ms)
+[       OK ] Drive.SurvivesAJumpOfTheWheelOdometry (42536 ms)
+[       OK ] Drive.SurvivesASilentImu (42967 ms)
+[       OK ] Drive.TracksWithinCentimetres (44540 ms)
+[       OK ] Drive.LosesAndFindsItselfAgain (93802 ms)
+### exit 0
+### 14:56:51 source ~/loc_ws/env.sh; ($T/run_bag $CFG $PLY $CACHE $R/s1 $LIDAR $RUN1 --searches 30; cut -c1-200 $R/s1.csv) & (timeout 200 $T/run_bag $CFG $PLY $CACHE $R/a1 $LIDAR $RUN1; python3 $D/../../../../../loc_ws/src/map_localization/tools/eval_gnss.py $R/light1.npz $R/a1.tum) & wait
+terminate called after throwing an instance of 'rosbag::BagIOException'
+  what():  Error opening file: /home/cuong/warthog/src/outdoor_waypoint_nav/results/3D/run_20261230_142034/data_2026-12-30-14-20-37_0.bag
+terminate called after throwing an instance of 'rosbag::BagIOException'
+  what():  Error opening file: /home/cuong/warthog/src/outdoor_waypoint_nav/results/3D/run_20261230_142034/data_2026-12-30-14-20-37_0.bag
+bash: line 1: 178378 Aborted                 (core dumped) $T/run_bag $CFG $PLY $CACHE $R/s1 $LIDAR $RUN1 --searches 30
+cut: /home/cuong/loc_ws/results/real/s1.csv: No such file or directory
+timeout: the monitored command dumped core
+bash: line 1: 178379 Aborted                 timeout 200 $T/run_bag $CFG $PLY $CACHE $R/a1 $LIDAR $RUN1
+Traceback (most recent call last):
+  File "/home/cuong/warthog/src/outdoor_waypoint_nav/results/3D/../../../../../loc_ws/src/map_localization/tools/eval_gnss.py", line 50, in <module>
+    t, x, y, w = load(name)
+  File "/home/cuong/warthog/src/outdoor_waypoint_nav/results/3D/../../../../../loc_ws/src/map_localization/tools/eval_gnss.py", line 23, in load
+    p = np.loadtxt(name, ndmin=2)
+  File "/usr/lib/python3/dist-packages/numpy/lib/npyio.py", line 968, in loadtxt
+    fh = np.lib._datasource.open(fname, 'rt', encoding=encoding)
+  File "/usr/lib/python3/dist-packages/numpy/lib/_datasource.py", line 269, in open
+    return ds.open(path, mode, encoding=encoding, newline=newline)
+  File "/usr/lib/python3/dist-packages/numpy/lib/_datasource.py", line 623, in open
+    raise IOError("%s not found." % path)
+OSError: /home/cuong/loc_ws/results/real/a1.tum not found.
+### exit 0

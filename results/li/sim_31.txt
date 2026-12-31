@@ -1,0 +1,1 @@
+38 tries: 37 right, 0 WRONG, 1 refused, 2.72 s per search

@@ -1,0 +1,20 @@
+Note: Google Test filter = Odometry.*:*StopsAndGoes*
+[==========] Running 3 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from Odometry
+[ RUN      ] Odometry.StaysRightOverManySteps
+[       OK ] Odometry.StaysRightOverManySteps (26705 ms)
+[----------] 1 test from Odometry (26705 ms total)
+
+[----------] 2 tests from Inputs/DriveWith
+[ RUN      ] Inputs/DriveWith.StopsAndGoes/LidarImu
+[       OK ] Inputs/DriveWith.StopsAndGoes/LidarImu (33414 ms)
+[ RUN      ] Inputs/DriveWith.StopsAndGoes/LidarImuWheels
+[  SKIPPED ] Inputs/DriveWith.StopsAndGoes/LidarImuWheels (0 ms)
+[----------] 2 tests from Inputs/DriveWith (33415 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 2 test suites ran. (60120 ms total)
+[  PASSED  ] 2 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] Inputs/DriveWith.StopsAndGoes/LidarImuWheels

@@ -1,0 +1,2 @@
+drive 0: 10 m, found after 3.0 s, xy median 0.014 p95 0.041 max 0.097 m, yaw p95 0.07 deg
+ALL LiDAR+IMU: found 1 of 1, 397 scans, TRACKING 229, lost 0 times, usable but wrong 0; xy median 0.014 p95 0.041 max 0.097 m; yaw p95 0.07 max 0.13 deg; 47 ms median 60 ms p95

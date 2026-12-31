@@ -1,0 +1,76 @@
+# Định vị trên bản đồ SLAM. Khóa viết sai tên sẽ bị báo lỗi.
+# Đơn vị: m, s, độ. Giá trị là điểm khởi đầu, chỉnh bằng dữ liệu thật (README.md).
+
+map:
+  voxel: 0.10             # độ phân giải bề mặt bản đồ
+  normal_radius: 0.30
+  min_points: 1
+  ground_cell: 0.50
+
+robot:
+  base_to_lidar: [0.0, 0.0, 0.93, 0.0, 0.0, 0.0]   # x y z roll pitch yaw
+  base_to_imu: [0.5, 0.0, 0.2, 0.0, 0.0, 0.0]
+  base_height: 0.30       # base_link cao hơn mặt đất
+  use_wheels: false       # mặc định chỉ dùng LiDAR + IMU; true = thêm vận tốc bánh xe (encoder)
+  imu_delay: 0.0          # trừ vào timestamp
+  wheel_delay: 0.0        # chỉ có tác dụng khi use_wheels: true
+  imu_period: 0.0397      # làm đều timestamp IMU 25 Hz (đo trên bag 30/12: dao động 21 ms); 0 = tắt
+
+scan:
+  min_range: 1.5
+  max_range: 80.0
+  voxel: 0.30
+  max_points: 5000
+
+search:                   # tìm trên toàn bản đồ, không cần vị trí đoán trước
+  yaw_step: 5.0
+  probes: 400
+  keep: 1500
+  refine: 30
+  threads: 3
+  min_inlier_ratio: 0.60
+  min_margin: 0.12        # phải hơn chỗ đứng nhì chừng này
+  max_rms: 0.12
+  max_penetration: 0.12   # tỉ lệ tia đi xuyên tường của bản đồ; nới thêm nửa phần tỉ lệ khớp vượt min_inlier_ratio
+  min_information: 0.003  # hướng yếu nhất; 0.003 ứng với khoảng 5 cm
+  gather_time: 3.0
+  gather_scans: 10
+  confirm: 5              # số scan phải khớp trọn vẹn trước khi được dùng; 3 scan mâu thuẫn thì bỏ
+  absolute_heading: false # chỉ bật khi đã kiểm chứng hướng của IMU qua nhiều lần khởi động
+  heading_offset: 0.0
+  heading_tolerance: 15.0
+
+match:
+  iterations: 20
+  max_distance: 1.0
+  min_distance: 0.30
+  huber: 0.08
+  inlier_distance: 0.20
+  min_information: 0.003  # tỉ lệ điểm phải ràng buộc hướng yếu nhất (bằng ngưỡng của bước tìm)
+  threads: 2
+
+track:
+  use_map: true
+  use_scan_scan: true
+  map_sigma: 0.05
+  map_points: 300         # số điểm coi là độc lập trong một scan
+  scan_points: 100
+  min_inlier_ratio: 0.45
+  max_rms: 0.12
+  contradiction_ratio: 0.25
+  lost_after: 10
+  blind_distance: 20.0
+  blind_time: 60.0
+  max_correction: 0.50
+  max_turn: 5.0
+
+window:
+  lag: 3.0
+  imu: rotation           # none, rotation, preintegration (cần gyro và gia tốc thô đúng)
+  rotation_floor: 0.05
+  rotation_rate: 0.02
+  rotation_timing: 0.010
+  tilt_sigma: 0.7
+  wheel_floor: 0.010      # ba dòng wheel_*: chỉ khi use_wheels: true
+  wheel_scale: 0.05
+  wheel_side: 0.03

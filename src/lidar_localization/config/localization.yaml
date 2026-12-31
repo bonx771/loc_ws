@@ -1,0 +1,47 @@
+# Tham số của lidarLocalization. Giá trị là điểm khởi đầu, đã thử bằng mô phỏng;
+# phải chỉnh lại bằng dữ liệu thật của xe (xem README.md, mục "Chỉnh tham số").
+
+# --- Bản đồ và scan ---
+map_voxel: 0.20            # m, độ phân giải bản đồ dùng để khớp
+scan_voxel: 0.40           # m, độ phân giải scan
+scan_min_range: 2.0        # m, bỏ điểm quá gần
+scan_max_range: 60.0       # m
+max_scan_points: 6000      # nhiều hơn thì lấy thưa đều
+match_rate: 5.0            # Hz, số lần khớp mỗi giây
+threads: 2                 # nhiều hơn hầu như không nhanh thêm
+
+# --- ICP điểm - mặt phẳng ---
+max_iterations: 20
+max_distance: 1.5          # m, giới hạn cặp điểm ở vòng đầu
+min_distance: 0.4          # m, và ở các vòng cuối
+inlier_distance: 0.30      # m, điểm gần bản đồ hơn mức này là "khớp"
+min_information: 0.015     # hướng có ít thông tin hơn mức này thì giữ theo odometry
+
+# Tỉ lệ khớp (inlier_ratio) chỉ tính các điểm cao hơn mặt đất 0.5 m: mặt đất
+# phẳng chỗ nào cũng khớp nên không chứng minh được vị trí.
+
+# --- Tìm vị trí ban đầu quanh vị trí dự đoán ---
+search_range: 3.0          # m
+search_yaw_range: 20.0     # độ
+init_inlier_ratio: 0.60    # tỉ lệ khớp tối thiểu để nhận vị trí đầu
+init_margin: 0.10          # phải hơn mọi vị trí khác ít nhất mức này
+
+# --- Khi nào tin kết quả ---
+min_inlier_ratio: 0.50
+contradiction_ratio: 0.25  # thấp hơn: bản đồ mâu thuẫn với vị trí
+lost_after: 10             # số scan mâu thuẫn liên tiếp trước khi LOST
+max_rms: 0.15              # m
+max_step: 0.60             # m, hiệu chỉnh lớn hơn giữa hai scan thì không tin
+max_yaw_step: 6.0          # độ
+blind_distance: 15.0       # m chạy chỉ bằng odometry trước khi LOST
+blind_time: 60.0           # s
+
+# --- Tốc độ dịch map -> odom khi xe đang chạy ---
+max_linear_rate: 0.30      # m/s
+max_vertical_rate: 0.50    # m/s
+max_yaw_rate: 5.0          # độ/s
+
+# --- TF ---
+tf_rate: 50.0              # Hz
+tf_lead: 0.20              # s, TF được ghi trước chừng này. Node treo lâu hơn thì
+                           # /state_estimation ngừng và xe dừng.

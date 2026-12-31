@@ -1,0 +1,23 @@
+### 15:54:59 ~/loc_ws/tests.sh
+listed: 20  passed: 19  failed: 0  skipped: 1
+### exit 1
+### 15:56:33 ~/loc_ws/neg.sh
+outside, real scans a: 20 tries, 0 ACCEPTED, best match 0.357, 7.0 s each
+outside, real scans b: 20 tries, 0 ACCEPTED, best match 0.452, 6.6 s each
+38 tries: 37 right, 0 WRONG, 1 refused, 2.72 s per search
+38 tries: 37 right, 0 WRONG, 1 refused, 2.37 s per search
+### exit 0
+### 15:59:02 ~/loc_ws/real.sh
+434 scans, 197 m, 0 breaks, 2086186 points
+564 scans, 223 m, 0 breaks, 2537697 points
+### exit 0
+### 16:00:44 ~/loc_ws/drives.sh d3 '1 2 6 8' 1 40
+seed 1 drive 0: 27 m, found after 3.0 s, xy median 0.010 p95 0.028 max 0.119 m, yaw p95 0.09 deg
+seed 1 ALL LiDAR+IMU: found 1 of 1, 397 scans, TRACKING 368, lost 0 times, usable but wrong 0; xy median 0.010 p95 0.028 max 0.119 m; yaw p95 0.09 max 0.62 deg; 37 ms median 66 ms p95
+seed 2 drive 0: 14 m, found after 3.1 s, xy median 0.014 p95 0.027 max 0.036 m, yaw p95 0.09 deg
+seed 2 ALL LiDAR+IMU: found 1 of 1, 397 scans, TRACKING 244, lost 0 times, usable but wrong 0; xy median 0.014 p95 0.027 max 0.036 m; yaw p95 0.09 max 0.12 deg; 46 ms median 72 ms p95
+seed 6 drive 0: 26 m, found after 3.1 s, xy median 0.017 p95 0.044 max 0.056 m, yaw p95 0.10 deg
+seed 6 ALL LiDAR+IMU: found 1 of 1, 397 scans, TRACKING 356, lost 0 times, usable but wrong 0; xy median 0.017 p95 0.044 max 0.056 m; yaw p95 0.10 max 0.16 deg; 43 ms median 75 ms p95
+seed 8 drive 0: 10 m, found after 3.0 s, xy median 0.010 p95 0.021 max 0.041 m, yaw p95 0.06 deg
+seed 8 ALL LiDAR+IMU: found 1 of 1, 397 scans, TRACKING 266, lost 0 times, usable but wrong 0; xy median 0.010 p95 0.021 max 0.041 m; yaw p95 0.06 max 0.10 deg; 45 ms median 69 ms p95
+### exit 0

@@ -1,0 +1,3 @@
+[----------] Global test environment tear-down
+[==========] 17 tests from 3 test suites ran. (21469 ms total)
+[  PASSED  ] 17 tests.

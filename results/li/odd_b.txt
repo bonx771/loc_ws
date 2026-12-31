@@ -1,0 +1,1 @@
+217 scans: TRACKING 208, DEGRADED 3, INITIALIZING 6, LOST 0; per scan 158 ms median, 276 ms p95, 9121 ms max

@@ -1,0 +1,4 @@
+[33m[WARN] [1798620834.634818155, 1798617043.502381127]: Not localized: 31% of the rays pass through walls of the map.[0m
+[33m[WARN] [1798620840.550231360, 1798617049.417907389]: Place found in 2.9 s: 98% on the map, 46% better than any other place.[0m
+[33m[WARN] [1798620842.686550117, 1798617051.555074757]: Localization INITIALIZING -> TRACKING. [0m
+[0m[INFO] [1798620829.137084166, 1798617038.004362657]: mapLocalization: 1114381 surfaces from the cache /home/cuong/loc_ws/results/li/mb.bin, 4496 m2 to stand on. Inputs: LiDAR, IMU.[0m

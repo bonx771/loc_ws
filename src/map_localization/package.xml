@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>map_localization</name>
+  <version>0.1.0</version>
+  <description>
+    Finds the robot anywhere in a saved 3D SLAM map without an initial pose, and
+    tracks it with LiDAR, IMU and wheels in a sliding window.
+  </description>
+  <maintainer email="cuong@example.com">cuong</maintainer>
+  <license>BSD-3-Clause</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>geometry_msgs</depend>
+  <depend>lidar_localization</depend>
+  <depend>nav_msgs</depend>
+  <depend>pcl_conversions</depend>
+  <depend>rosbag</depend>
+  <depend>roscpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>tf2</depend>
+  <depend>tf2_ros</depend>
+  <depend>yaml-cpp</depend>
+</package>

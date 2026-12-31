@@ -1,0 +1,398 @@
+drive,t,state,usable,x,y,yaw_deg,error_xy,error_z,error_yaw_deg,sigma_xy,inlier,unobservable,ms,message
+0,0.30,INITIALIZING,0,27.222,-6.718,-44.65,nan,nan,nan,1.4142,0.000,0,26.2,waiting for the first scan
+0,0.40,INITIALIZING,0,27.309,-6.804,-44.61,nan,nan,nan,1.4142,0.000,0,35.1,waiting for the first scan
+0,0.50,INITIALIZING,0,27.397,-6.890,-44.48,nan,nan,nan,1.4142,0.000,0,15.3,waiting for the first scan
+0,0.60,INITIALIZING,0,27.483,-6.975,-44.34,nan,nan,nan,1.4142,0.000,0,26.2,waiting for the first scan
+0,0.70,INITIALIZING,0,27.569,-7.060,-44.20,nan,nan,nan,1.4142,0.000,0,39.4,waiting for the first scan
+0,0.80,INITIALIZING,0,27.655,-7.143,-44.07,nan,nan,nan,1.4142,0.000,0,24.9,waiting for the first scan
+0,0.90,INITIALIZING,0,27.740,-7.227,-43.96,nan,nan,nan,1.4142,0.000,0,34.8,waiting for the first scan
+0,1.00,INITIALIZING,0,27.825,-7.308,-43.84,nan,nan,nan,1.4142,0.000,0,38.7,waiting for the first scan
+0,1.10,INITIALIZING,0,27.910,-7.388,-43.54,nan,nan,nan,1.4142,0.000,0,87.8,waiting for the first scan
+0,1.20,INITIALIZING,0,27.994,-7.468,-43.24,nan,nan,nan,1.4142,0.000,0,43.1,waiting for the first scan
+0,1.30,INITIALIZING,0,28.077,-7.547,-42.95,nan,nan,nan,1.4142,0.000,0,53.1,waiting for the first scan
+0,1.40,INITIALIZING,0,28.159,-7.624,-42.66,nan,nan,nan,1.4142,0.000,0,25.9,waiting for the first scan
+0,1.50,INITIALIZING,0,28.241,-7.702,-42.43,nan,nan,nan,1.4142,0.000,0,83.5,waiting for the first scan
+0,1.60,INITIALIZING,0,28.324,-7.775,-42.14,nan,nan,nan,1.4142,0.000,0,46.5,waiting for the first scan
+0,1.70,INITIALIZING,0,28.406,-7.847,-41.60,nan,nan,nan,1.4142,0.000,0,96.7,waiting for the first scan
+0,1.80,INITIALIZING,0,28.487,-7.919,-41.06,nan,nan,nan,1.4142,0.000,0,62.0,waiting for the first scan
+0,1.90,INITIALIZING,0,28.566,-7.989,-40.54,nan,nan,nan,1.4142,0.000,0,115.5,waiting for the first scan
+0,2.00,INITIALIZING,0,28.645,-8.058,-40.02,nan,nan,nan,1.4142,0.000,0,36.9,waiting for the first scan
+0,2.10,INITIALIZING,0,28.723,-8.126,-39.56,nan,nan,nan,1.4142,0.000,0,29.9,waiting for the first scan
+0,2.20,INITIALIZING,0,28.802,-8.190,-39.06,nan,nan,nan,1.4142,0.000,0,33.5,waiting for the first scan
+0,2.30,INITIALIZING,0,28.881,-8.251,-38.24,nan,nan,nan,1.4142,0.000,0,80.4,waiting for the first scan
+0,2.40,INITIALIZING,0,28.959,-8.311,-37.43,nan,nan,nan,1.4142,0.000,0,34.1,waiting for the first scan
+0,2.50,INITIALIZING,0,29.036,-8.370,-36.64,nan,nan,nan,1.4142,0.000,0,48.7,waiting for the first scan
+0,2.60,LOST,0,29.111,-8.428,-35.86,nan,nan,nan,1.4142,0.902,1,8269.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,2.70,INITIALIZING,0,29.184,-8.484,-35.10,nan,nan,nan,1.4142,0.000,0,18.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,2.80,INITIALIZING,0,29.257,-8.539,-34.32,nan,nan,nan,1.4142,0.000,0,22.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,2.90,INITIALIZING,0,29.333,-8.585,-33.27,nan,nan,nan,1.4142,0.000,0,26.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.00,INITIALIZING,0,29.407,-8.631,-32.24,nan,nan,nan,1.4142,0.000,0,17.2,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.10,INITIALIZING,0,29.480,-8.676,-31.22,nan,nan,nan,1.4142,0.000,0,14.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.20,INITIALIZING,0,29.551,-8.719,-30.23,nan,nan,nan,1.4142,0.000,0,14.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.30,INITIALIZING,0,29.621,-8.762,-29.27,nan,nan,nan,1.4142,0.000,0,19.8,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.40,INITIALIZING,0,29.688,-8.803,-28.33,nan,nan,nan,1.4142,0.000,0,14.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.50,INITIALIZING,0,29.755,-8.843,-26.96,nan,nan,nan,1.4142,0.000,0,12.6,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.60,INITIALIZING,0,29.824,-8.873,-25.84,nan,nan,nan,1.4142,0.000,0,13.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.70,INITIALIZING,0,29.891,-8.901,-24.79,nan,nan,nan,1.4142,0.000,0,8.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.80,INITIALIZING,0,29.956,-8.930,-23.77,nan,nan,nan,1.4142,0.000,0,11.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,3.90,INITIALIZING,0,30.020,-8.957,-22.78,nan,nan,nan,1.4142,0.000,0,16.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.00,INITIALIZING,0,30.081,-8.983,-21.82,nan,nan,nan,1.4142,0.000,0,9.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.10,INITIALIZING,0,30.141,-9.009,-20.89,nan,nan,nan,1.4142,0.000,0,12.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.20,INITIALIZING,0,30.198,-9.034,-19.81,nan,nan,nan,1.4142,0.000,0,9.5,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.30,INITIALIZING,0,30.254,-9.057,-18.54,nan,nan,nan,1.4142,0.000,0,7.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.40,INITIALIZING,0,30.311,-9.072,-17.37,nan,nan,nan,1.4142,0.000,0,11.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.50,INITIALIZING,0,30.366,-9.086,-16.57,nan,nan,nan,1.4142,0.000,0,8.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.60,INITIALIZING,0,30.418,-9.099,-15.79,nan,nan,nan,1.4142,0.000,0,18.5,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.70,INITIALIZING,0,30.469,-9.112,-15.05,nan,nan,nan,1.4142,0.000,0,9.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.80,INITIALIZING,0,30.518,-9.125,-14.33,nan,nan,nan,1.4142,0.000,0,8.6,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,4.90,INITIALIZING,0,30.565,-9.136,-13.65,nan,nan,nan,1.4142,0.000,0,8.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,5.00,INITIALIZING,0,30.609,-9.148,-12.99,nan,nan,nan,1.4142,0.000,0,8.2,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,5.10,INITIALIZING,0,30.652,-9.159,-12.36,nan,nan,nan,0.0221,0.867,0,4685.8,
+0,5.20,INITIALIZING,0,30.693,-9.169,-11.57,nan,nan,nan,0.0217,0.877,0,39.0,
+0,5.30,INITIALIZING,0,30.732,-9.179,-10.80,nan,nan,nan,0.0236,0.864,0,36.0,
+0,5.40,INITIALIZING,0,30.770,-9.186,-10.07,nan,nan,nan,0.0225,0.865,0,30.6,
+0,5.50,LOST,0,30.806,-9.190,-9.37,nan,nan,nan,1.4142,0.851,0,73.8,the place found was not confirmed: the match did not converge
+0,5.60,INITIALIZING,0,30.840,-9.194,-8.76,nan,nan,nan,1.4142,0.000,0,9.8,the place found was not confirmed: the match did not converge
+0,5.70,INITIALIZING,0,30.873,-9.197,-8.38,nan,nan,nan,1.4142,0.000,0,8.5,the place found was not confirmed: the match did not converge
+0,5.80,INITIALIZING,0,30.903,-9.201,-8.02,nan,nan,nan,1.4142,0.000,0,4.3,the place found was not confirmed: the match did not converge
+0,5.90,INITIALIZING,0,30.932,-9.204,-7.68,nan,nan,nan,1.4142,0.000,0,4.0,the place found was not confirmed: the match did not converge
+0,6.00,INITIALIZING,0,30.959,-9.207,-7.36,nan,nan,nan,1.4142,0.000,0,4.2,the place found was not confirmed: the match did not converge
+0,6.10,INITIALIZING,0,30.985,-9.210,-7.06,nan,nan,nan,1.4142,0.000,0,4.1,the place found was not confirmed: the match did not converge
+0,6.20,INITIALIZING,0,31.008,-9.212,-6.78,nan,nan,nan,1.4142,0.000,0,4.0,the place found was not confirmed: the match did not converge
+0,6.30,INITIALIZING,0,31.031,-9.215,-6.52,nan,nan,nan,1.4142,0.000,0,4.1,the place found was not confirmed: the match did not converge
+0,6.40,INITIALIZING,0,31.051,-9.217,-6.27,nan,nan,nan,1.4142,0.000,0,4.5,the place found was not confirmed: the match did not converge
+0,6.50,INITIALIZING,0,31.070,-9.219,-6.05,nan,nan,nan,1.4142,0.000,0,4.5,the place found was not confirmed: the match did not converge
+0,6.60,INITIALIZING,0,31.088,-9.221,-5.84,nan,nan,nan,1.4142,0.000,0,4.1,the place found was not confirmed: the match did not converge
+0,6.70,INITIALIZING,0,31.104,-9.223,-5.65,nan,nan,nan,1.4142,0.000,0,4.7,the place found was not confirmed: the match did not converge
+0,6.80,INITIALIZING,0,31.119,-9.225,-5.47,nan,nan,nan,1.4142,0.000,0,5.0,the place found was not confirmed: the match did not converge
+0,6.90,INITIALIZING,0,31.132,-9.226,-5.31,nan,nan,nan,1.4142,0.000,0,4.6,the place found was not confirmed: the match did not converge
+0,7.00,INITIALIZING,0,31.145,-9.227,-5.17,nan,nan,nan,1.4142,0.000,0,4.7,the place found was not confirmed: the match did not converge
+0,7.10,INITIALIZING,0,31.156,-9.229,-5.02,nan,nan,nan,1.4142,0.000,0,4.3,the place found was not confirmed: the match did not converge
+0,7.20,INITIALIZING,0,31.166,-9.230,-4.87,nan,nan,nan,1.4142,0.000,0,4.1,the place found was not confirmed: the match did not converge
+0,7.30,INITIALIZING,0,31.174,-9.231,-4.73,nan,nan,nan,1.4142,0.000,0,4.2,the place found was not confirmed: the match did not converge
+0,7.40,INITIALIZING,0,31.182,-9.232,-4.61,nan,nan,nan,1.4142,0.000,0,4.9,the place found was not confirmed: the match did not converge
+0,7.50,INITIALIZING,0,31.189,-9.232,-4.50,nan,nan,nan,1.4142,0.000,0,4.5,the place found was not confirmed: the match did not converge
+0,7.60,INITIALIZING,0,31.195,-9.233,-4.41,nan,nan,nan,1.4142,0.000,0,4.2,the place found was not confirmed: the match did not converge
+0,7.70,INITIALIZING,0,31.200,-9.233,-4.33,nan,nan,nan,1.4142,0.000,0,4.2,the place found was not confirmed: the match did not converge
+0,7.80,INITIALIZING,0,31.204,-9.234,-4.26,nan,nan,nan,1.4142,0.000,0,4.8,the place found was not confirmed: the match did not converge
+0,7.90,INITIALIZING,0,31.207,-9.234,-4.21,nan,nan,nan,1.4142,0.000,0,4.5,the place found was not confirmed: the match did not converge
+0,8.00,INITIALIZING,0,31.210,-9.235,-4.16,nan,nan,nan,0.0314,0.827,0,2695.1,
+0,8.10,INITIALIZING,0,31.213,-9.235,-4.13,nan,nan,nan,0.0235,0.825,0,16.9,
+0,8.20,LOST,0,31.214,-9.235,-4.10,nan,nan,nan,1.4142,0.820,1,15.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,8.30,INITIALIZING,0,31.216,-9.235,-4.08,nan,nan,nan,1.4142,0.000,0,5.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,8.40,INITIALIZING,0,31.217,-9.235,-4.06,nan,nan,nan,1.4142,0.000,0,4.2,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,8.50,INITIALIZING,0,31.217,-9.235,-4.05,nan,nan,nan,1.4142,0.000,0,4.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,8.60,INITIALIZING,0,31.217,-9.235,-4.05,nan,nan,nan,1.4142,0.000,0,6.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,8.70,INITIALIZING,0,31.218,-9.235,-4.05,nan,nan,nan,1.4142,0.000,0,6.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,8.80,INITIALIZING,0,31.218,-9.235,-4.05,nan,nan,nan,1.4142,0.000,0,8.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,8.90,INITIALIZING,0,31.218,-9.235,-4.05,nan,nan,nan,1.4142,0.000,0,4.8,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.00,INITIALIZING,0,31.218,-9.235,-4.05,nan,nan,nan,1.4142,0.000,0,4.6,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.10,INITIALIZING,0,31.218,-9.235,-4.05,nan,nan,nan,1.4142,0.000,0,4.8,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.20,INITIALIZING,0,31.218,-9.235,-4.04,nan,nan,nan,1.4142,0.000,0,5.2,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.30,INITIALIZING,0,31.219,-9.236,-4.03,nan,nan,nan,1.4142,0.000,0,7.1,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.40,INITIALIZING,0,31.219,-9.236,-4.02,nan,nan,nan,1.4142,0.000,0,4.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.50,INITIALIZING,0,31.221,-9.236,-4.00,nan,nan,nan,1.4142,0.000,0,9.5,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.60,INITIALIZING,0,31.222,-9.236,-3.97,nan,nan,nan,1.4142,0.000,0,5.6,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.70,INITIALIZING,0,31.224,-9.236,-3.94,nan,nan,nan,1.4142,0.000,0,6.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.80,INITIALIZING,0,31.227,-9.236,-3.90,nan,nan,nan,1.4142,0.000,0,4.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,9.90,INITIALIZING,0,31.231,-9.237,-3.84,nan,nan,nan,1.4142,0.000,0,4.6,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.00,INITIALIZING,0,31.235,-9.237,-3.78,nan,nan,nan,1.4142,0.000,0,5.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.10,INITIALIZING,0,31.239,-9.238,-3.70,nan,nan,nan,1.4142,0.000,0,4.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.20,INITIALIZING,0,31.245,-9.238,-3.61,nan,nan,nan,1.4142,0.000,0,4.9,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.30,INITIALIZING,0,31.252,-9.239,-3.51,nan,nan,nan,1.4142,0.000,0,5.2,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.40,INITIALIZING,0,31.259,-9.239,-3.40,nan,nan,nan,1.4142,0.000,0,5.2,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.50,INITIALIZING,0,31.268,-9.239,-3.26,nan,nan,nan,1.4142,0.000,0,4.5,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.60,INITIALIZING,0,31.278,-9.239,-3.11,nan,nan,nan,1.4142,0.000,0,4.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.70,INITIALIZING,0,31.288,-9.239,-2.94,nan,nan,nan,0.0335,0.803,0,2697.8,
+0,10.80,LOST,0,31.301,-9.239,-2.75,nan,nan,nan,1.4142,0.801,1,14.9,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,10.90,INITIALIZING,0,31.314,-9.239,-2.55,nan,nan,nan,1.4142,0.000,0,5.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.00,INITIALIZING,0,31.328,-9.239,-2.32,nan,nan,nan,1.4142,0.000,0,4.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.10,INITIALIZING,0,31.344,-9.239,-2.07,nan,nan,nan,1.4142,0.000,0,4.8,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.20,INITIALIZING,0,31.362,-9.240,-1.89,nan,nan,nan,1.4142,0.000,0,4.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.30,INITIALIZING,0,31.381,-9.240,-1.72,nan,nan,nan,1.4142,0.000,0,3.6,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.40,INITIALIZING,0,31.401,-9.240,-1.54,nan,nan,nan,1.4142,0.000,0,4.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.50,INITIALIZING,0,31.423,-9.240,-1.34,nan,nan,nan,1.4142,0.000,0,4.7,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.60,INITIALIZING,0,31.447,-9.240,-1.13,nan,nan,nan,1.4142,0.000,0,4.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.70,INITIALIZING,0,31.472,-9.240,-0.91,nan,nan,nan,1.4142,0.000,0,5.2,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.80,INITIALIZING,0,31.499,-9.240,-0.66,nan,nan,nan,1.4142,0.000,0,4.5,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,11.90,INITIALIZING,0,31.528,-9.240,-0.41,nan,nan,nan,1.4142,0.000,0,4.9,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.00,INITIALIZING,0,31.558,-9.241,-0.14,nan,nan,nan,1.4142,0.000,0,5.1,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.10,INITIALIZING,0,31.590,-9.241,0.15,nan,nan,nan,1.4142,0.000,0,5.8,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.20,INITIALIZING,0,31.624,-9.241,0.46,nan,nan,nan,1.4142,0.000,0,5.4,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.30,INITIALIZING,0,31.660,-9.241,0.82,nan,nan,nan,1.4142,0.000,0,6.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.40,INITIALIZING,0,31.698,-9.241,1.31,nan,nan,nan,1.4142,0.000,0,7.1,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.50,INITIALIZING,0,31.738,-9.241,1.83,nan,nan,nan,1.4142,0.000,0,10.1,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.60,INITIALIZING,0,31.780,-9.239,2.38,nan,nan,nan,1.4142,0.000,0,4.3,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.70,INITIALIZING,0,31.824,-9.236,2.96,nan,nan,nan,1.4142,0.000,0,5.2,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.80,INITIALIZING,0,31.869,-9.232,3.46,nan,nan,nan,1.4142,0.000,0,6.0,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,12.90,INITIALIZING,0,31.917,-9.228,3.84,nan,nan,nan,1.4142,0.000,0,6.6,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,13.00,INITIALIZING,0,31.967,-9.225,4.25,nan,nan,nan,1.4142,0.000,0,5.8,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,13.10,INITIALIZING,0,32.018,-9.221,4.67,nan,nan,nan,1.4142,0.000,0,7.6,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,13.20,INITIALIZING,0,32.072,-9.216,5.10,nan,nan,nan,1.4142,0.000,0,12.5,the place found was not confirmed: 1 direction(s) without structure, odometry fills in
+0,13.30,INITIALIZING,0,32.128,-9.212,5.55,nan,nan,nan,0.0239,0.771,0,3249.0,
+0,13.40,INITIALIZING,0,32.186,-9.207,6.17,nan,nan,nan,0.0198,0.786,0,36.5,
+0,13.50,INITIALIZING,0,32.246,-9.203,6.97,nan,nan,nan,0.0195,0.798,0,38.7,
+0,13.60,INITIALIZING,0,32.308,-9.193,7.79,nan,nan,nan,0.0213,0.792,0,29.0,
+0,13.70,TRACKING,1,32.371,-9.182,8.55,0.0145,0.0496,0.036,0.0224,0.801,0,45.5,
+0,13.80,TRACKING,1,32.437,-9.172,9.17,0.0082,0.0507,0.056,0.0224,0.801,0,38.2,
+0,13.90,TRACKING,1,32.504,-9.160,9.81,0.0134,0.0396,0.001,0.0219,0.804,0,30.1,
+0,14.00,TRACKING,1,32.574,-9.149,10.47,0.0193,0.0461,0.011,0.0209,0.799,0,44.8,
+0,14.10,TRACKING,1,32.646,-9.137,11.15,0.0105,0.0405,0.011,0.0188,0.813,0,33.4,
+0,14.20,TRACKING,1,32.720,-9.125,12.15,0.0184,0.0403,0.034,0.0177,0.803,0,33.4,
+0,14.30,TRACKING,1,32.795,-9.107,13.34,0.0073,0.0371,0.010,0.0171,0.819,0,39.4,
+0,14.40,TRACKING,1,32.870,-9.086,14.43,0.0099,0.0393,0.013,0.0160,0.823,0,56.1,
+0,14.50,TRACKING,1,32.948,-9.064,15.35,0.0129,0.0397,0.061,0.0155,0.829,0,51.5,
+0,14.60,TRACKING,1,33.028,-9.042,16.29,0.0123,0.0282,0.022,0.0182,0.822,0,63.2,
+0,14.70,TRACKING,1,33.110,-9.019,17.25,0.0175,0.0321,0.014,0.0166,0.828,0,42.5,
+0,14.80,TRACKING,1,33.194,-8.995,18.23,0.0311,0.0233,0.022,0.0169,0.824,0,63.8,
+0,14.90,TRACKING,1,33.278,-8.968,19.76,0.0348,0.0311,0.079,0.0168,0.820,0,49.0,
+0,15.00,TRACKING,1,33.361,-8.932,21.12,0.0304,0.0403,0.023,0.0166,0.830,0,46.9,
+0,15.10,TRACKING,1,33.446,-8.896,22.25,0.0239,0.0301,0.014,0.0151,0.826,0,61.7,
+0,15.20,TRACKING,1,33.533,-8.860,23.40,0.0176,0.0354,0.054,0.0136,0.826,0,41.4,
+0,15.30,TRACKING,1,33.622,-8.822,24.57,0.0251,0.0361,0.016,0.0133,0.823,0,36.8,
+0,15.40,TRACKING,1,33.712,-8.784,25.76,0.0254,0.0395,0.021,0.0144,0.826,0,38.4,
+0,15.50,TRACKING,1,33.800,-8.738,27.36,0.0195,0.0378,0.007,0.0123,0.831,0,36.5,
+0,15.60,TRACKING,1,33.888,-8.687,28.47,0.0184,0.0362,0.015,0.0124,0.819,0,51.7,
+0,15.70,TRACKING,1,33.977,-8.635,29.61,0.0155,0.0413,0.004,0.0133,0.823,0,35.7,
+0,15.80,TRACKING,1,34.067,-8.583,30.77,0.0167,0.0396,0.048,0.0129,0.821,0,36.2,
+0,15.90,TRACKING,1,34.159,-8.529,31.94,0.0127,0.0409,0.012,0.0149,0.888,0,41.1,
+0,16.00,TRACKING,1,34.252,-8.475,33.12,0.0238,0.0370,0.056,0.0151,0.889,0,55.6,
+0,16.10,TRACKING,1,34.340,-8.411,34.12,0.0111,0.0359,0.017,0.0139,0.886,0,40.6,
+0,16.20,TRACKING,1,34.429,-8.345,35.07,0.0079,0.0326,0.060,0.0133,0.896,0,33.9,
+0,16.30,TRACKING,1,34.519,-8.279,36.04,0.0175,0.0365,0.015,0.0128,0.897,0,35.5,
+0,16.40,TRACKING,1,34.610,-8.212,37.01,0.0164,0.0374,0.017,0.0126,0.899,0,53.9,
+0,16.50,TRACKING,1,34.702,-8.145,37.99,0.0199,0.0338,0.002,0.0130,0.897,0,35.4,
+0,16.60,TRACKING,1,34.793,-8.073,38.63,0.0101,0.0319,0.049,0.0125,0.895,0,41.1,
+0,16.70,TRACKING,1,34.881,-7.997,39.35,0.0149,0.0316,0.035,0.0124,0.905,0,36.2,
+0,16.80,TRACKING,1,34.971,-7.921,40.08,0.0292,0.0303,0.011,0.0126,0.909,0,58.5,
+0,16.90,TRACKING,1,35.061,-7.844,40.82,0.0145,0.0338,0.044,0.0137,0.905,0,39.6,
+0,17.00,TRACKING,1,35.152,-7.766,41.56,0.0135,0.0327,0.010,0.0131,0.907,0,38.6,
+0,17.10,TRACKING,1,35.243,-7.687,42.12,0.0254,0.0364,0.017,0.0127,0.859,0,34.0,
+0,17.20,TRACKING,1,35.331,-7.604,42.55,0.0171,0.0421,0.055,0.0125,0.856,0,54.7,
+0,17.30,TRACKING,1,35.419,-7.519,43.14,0.0129,0.0369,0.004,0.0131,0.860,0,38.9,
+0,17.40,TRACKING,1,35.508,-7.435,43.73,0.0170,0.0362,0.012,0.0137,0.859,0,38.0,
+0,17.50,TRACKING,1,35.597,-7.350,44.32,0.0102,0.0288,0.010,0.0142,0.846,0,37.1,
+0,17.60,TRACKING,1,35.687,-7.264,44.88,0.0155,0.0241,0.044,0.0134,0.852,0,58.7,
+0,17.70,TRACKING,1,35.774,-7.176,45.16,0.0195,0.0292,0.021,0.0137,0.847,0,39.0,
+0,17.80,TRACKING,1,35.860,-7.086,45.76,0.0139,0.0298,0.007,0.0132,0.853,0,33.7,
+0,17.90,TRACKING,1,35.947,-6.995,46.36,0.0093,0.0305,0.017,0.0130,0.851,0,36.3,
+0,18.00,TRACKING,1,36.033,-6.904,46.96,0.0118,0.0260,0.065,0.0128,0.861,0,56.1,
+0,18.10,TRACKING,1,36.120,-6.814,47.57,0.0107,0.0363,0.027,0.0133,0.870,0,38.4,
+0,18.20,TRACKING,1,36.206,-6.722,47.96,0.0061,0.0330,0.050,0.0132,0.856,0,35.9,
+0,18.30,TRACKING,1,36.288,-6.626,48.66,0.0124,0.0316,0.002,0.0133,0.858,0,33.5,
+0,18.40,TRACKING,1,36.369,-6.531,49.44,0.0146,0.0269,0.017,0.0139,0.862,0,53.9,
+0,18.50,TRACKING,1,36.451,-6.435,50.23,0.0067,0.0297,0.012,0.0136,0.859,0,32.4,
+0,18.60,TRACKING,1,36.533,-6.340,51.01,0.0037,0.0318,0.017,0.0135,0.859,0,34.5,
+0,18.70,TRACKING,1,36.614,-6.244,51.65,0.0064,0.0168,0.008,0.0137,0.859,0,33.6,
+0,18.80,TRACKING,1,36.688,-6.143,52.68,0.0141,0.0186,0.011,0.0131,0.872,0,53.4,
+0,18.90,TRACKING,1,36.762,-6.043,53.78,0.0136,0.0144,0.063,0.0137,0.869,0,37.0,
+0,19.00,TRACKING,1,36.835,-5.942,54.87,0.0105,0.0180,0.002,0.0127,0.876,0,38.0,
+0,19.10,TRACKING,1,36.908,-5.842,55.96,0.0127,0.0225,0.077,0.0125,0.876,0,39.1,
+0,19.20,TRACKING,1,36.980,-5.742,57.15,0.0143,0.0204,0.089,0.0122,0.892,0,48.8,
+0,19.30,TRACKING,1,37.041,-5.636,58.57,0.0094,0.0204,0.038,0.0125,0.897,0,34.9,
+0,19.40,TRACKING,1,37.102,-5.531,59.98,0.0101,0.0211,0.062,0.0122,0.908,0,33.6,
+0,19.50,TRACKING,1,37.163,-5.426,61.39,0.0169,0.0201,0.103,0.0121,0.905,0,30.5,
+0,19.60,TRACKING,1,37.223,-5.321,62.78,0.0216,0.0207,0.071,0.0128,0.953,0,62.3,
+0,19.70,TRACKING,1,37.279,-5.216,64.81,0.0167,0.0246,0.026,0.0136,0.940,0,47.3,
+0,19.80,TRACKING,1,37.323,-5.106,66.43,0.0132,0.0221,0.054,0.0133,0.948,0,52.1,
+0,19.90,TRACKING,1,37.368,-4.997,68.05,0.0122,0.0197,0.023,0.0130,0.951,0,48.3,
+0,20.00,TRACKING,1,37.412,-4.889,69.65,0.0039,0.0211,0.009,0.0125,0.954,0,69.3,
+0,20.10,TRACKING,1,37.456,-4.783,71.66,0.0060,0.0210,0.036,0.0132,0.949,0,72.5,
+0,20.20,TRACKING,1,37.487,-4.673,73.95,0.0161,0.0214,0.039,0.0131,0.943,0,64.1,
+0,20.30,TRACKING,1,37.514,-4.563,75.62,0.0050,0.0186,0.003,0.0129,0.935,0,53.4,
+0,20.40,TRACKING,1,37.540,-4.455,77.27,0.0037,0.0188,0.044,0.0129,0.937,0,120.0,
+0,20.50,TRACKING,1,37.566,-4.348,79.06,0.0064,0.0206,0.042,0.0139,0.940,0,53.0,
+0,20.60,TRACKING,1,37.589,-4.242,81.52,0.0101,0.0216,0.014,0.0133,0.938,0,66.5,
+0,20.70,TRACKING,1,37.598,-4.134,83.71,0.0106,0.0243,0.006,0.0129,0.936,0,77.0,
+0,20.80,TRACKING,1,37.606,-4.029,85.33,0.0134,0.0238,0.019,0.0129,0.938,0,132.0,
+0,20.90,TRACKING,1,37.615,-3.925,86.94,0.0166,0.0239,0.058,0.0138,0.935,0,71.3,
+0,21.00,TRACKING,1,37.623,-3.822,89.31,0.0088,0.0210,0.114,0.0133,0.941,0,67.6,
+0,21.10,TRACKING,1,37.622,-3.722,91.78,0.0171,0.0244,0.121,0.0132,0.944,0,62.6,
+0,21.20,TRACKING,1,37.614,-3.623,93.94,0.0070,0.0222,0.050,0.0126,0.949,0,105.9,
+0,21.30,TRACKING,1,37.606,-3.525,95.60,0.0069,0.0205,0.120,0.0131,0.944,0,63.6,
+0,21.40,TRACKING,1,37.598,-3.430,97.73,0.0095,0.0166,0.017,0.0126,0.949,0,59.0,
+0,21.50,TRACKING,1,37.590,-3.336,100.41,0.0092,0.0189,0.031,0.0122,0.950,0,68.3,
+0,21.60,TRACKING,1,37.569,-3.246,103.04,0.0103,0.0238,0.026,0.0122,0.948,0,137.4,
+0,21.70,TRACKING,1,37.544,-3.159,105.44,0.0074,0.0139,0.012,0.0130,0.949,0,74.4,
+0,21.80,TRACKING,1,37.520,-3.074,107.28,0.0104,0.0172,0.154,0.0126,0.951,0,89.6,
+0,21.90,TRACKING,1,37.497,-2.991,110.20,0.0037,0.0195,0.054,0.0123,0.950,0,79.9,
+0,22.00,TRACKING,1,37.474,-2.909,113.13,0.0017,0.0203,0.039,0.0121,0.946,0,124.5,
+0,22.10,TRACKING,1,37.437,-2.835,116.00,0.0057,0.0206,0.049,0.0126,0.948,0,74.8,
+0,22.20,TRACKING,1,37.397,-2.765,118.80,0.0052,0.0212,0.025,0.0125,0.947,0,81.8,
+0,22.30,TRACKING,1,37.358,-2.697,121.14,0.0058,0.0233,0.051,0.0123,0.947,0,91.4,
+0,22.40,TRACKING,1,37.320,-2.630,124.21,0.0051,0.0237,0.003,0.0126,0.947,0,52.3,
+0,22.50,TRACKING,1,37.284,-2.565,127.23,0.0077,0.0233,0.073,0.0123,0.949,0,47.5,
+0,22.60,TRACKING,1,37.240,-2.508,130.18,0.0023,0.0226,0.021,0.0121,0.948,0,99.7,
+0,22.70,TRACKING,1,37.189,-2.460,133.04,0.0070,0.0229,0.004,0.0127,0.941,0,55.6,
+0,22.80,TRACKING,1,37.140,-2.413,135.81,0.0073,0.0278,0.021,0.0123,0.942,0,53.3,
+0,22.90,TRACKING,1,37.092,-2.367,138.37,0.0108,0.0269,0.010,0.0121,0.939,0,88.8,
+0,23.00,TRACKING,1,37.045,-2.323,141.10,0.0064,0.0277,0.018,0.0126,0.934,0,47.8,
+0,23.10,TRACKING,1,37.000,-2.280,143.76,0.0070,0.0270,0.025,0.0123,0.934,0,43.3,
+0,23.20,TRACKING,1,36.952,-2.245,146.33,0.0116,0.0294,0.029,0.0115,0.903,0,30.1,
+0,23.30,TRACKING,1,36.900,-2.220,148.81,0.0078,0.0311,0.065,0.0115,0.901,0,63.6,
+0,23.40,TRACKING,1,36.850,-2.196,151.19,0.0043,0.0296,0.065,0.0124,0.889,0,30.3,
+0,23.50,TRACKING,1,36.801,-2.173,153.46,0.0156,0.0296,0.093,0.0121,0.892,0,32.6,
+0,23.60,TRACKING,1,36.755,-2.150,155.18,0.0097,0.0289,0.067,0.0121,0.892,0,31.1,
+0,23.70,TRACKING,1,36.710,-2.129,157.13,0.0135,0.0292,0.032,0.0119,0.895,0,52.3,
+0,23.80,TRACKING,1,36.667,-2.108,159.01,0.0121,0.0304,0.037,0.0130,0.884,0,33.0,
+0,23.90,TRACKING,1,36.626,-2.088,160.80,0.0106,0.0278,0.051,0.0127,0.888,0,33.4,
+0,24.00,TRACKING,1,36.584,-2.077,162.52,0.0112,0.0283,0.059,0.0127,0.887,0,30.3,
+0,24.10,TRACKING,1,36.543,-2.070,164.15,0.0122,0.0323,0.049,0.0126,0.889,0,36.8,
+0,24.20,TRACKING,1,36.504,-2.064,165.70,0.0151,0.0330,0.005,0.0126,0.880,0,64.0,
+0,24.30,TRACKING,1,36.467,-2.058,167.17,0.0156,0.0288,0.042,0.0140,0.890,0,34.7,
+0,24.40,TRACKING,1,36.432,-2.052,168.55,0.0125,0.0278,0.032,0.0138,0.894,0,36.2,
+0,24.50,TRACKING,1,36.398,-2.046,169.58,0.0136,0.0297,0.011,0.0137,0.892,0,35.6,
+0,24.60,TRACKING,1,36.367,-2.041,170.36,0.0082,0.0299,0.075,0.0133,0.890,0,34.7,
+0,24.70,TRACKING,1,36.337,-2.036,171.10,0.0101,0.0297,0.018,0.0130,0.891,0,35.5,
+0,24.80,TRACKING,1,36.309,-2.032,171.90,0.0113,0.0306,0.096,0.0129,0.889,0,34.4,
+0,24.90,TRACKING,1,36.282,-2.027,172.73,0.0158,0.0269,0.045,0.0126,0.891,0,30.8,
+0,25.00,TRACKING,1,36.258,-2.023,173.52,0.0168,0.0290,0.053,0.0124,0.889,0,29.9,
+0,25.10,TRACKING,1,36.235,-2.019,174.25,0.0166,0.0295,0.001,0.0124,0.891,0,53.3,
+0,25.20,TRACKING,1,36.213,-2.016,174.93,0.0141,0.0317,0.017,0.0137,0.886,0,33.1,
+0,25.30,TRACKING,1,36.193,-2.013,175.56,0.0134,0.0310,0.033,0.0134,0.889,0,33.3,
+0,25.40,TRACKING,1,36.174,-2.013,176.15,0.0107,0.0305,0.100,0.0134,0.894,0,32.9,
+0,25.50,TRACKING,1,36.157,-2.014,176.68,0.0091,0.0304,0.031,0.0138,0.896,0,34.4,
+0,25.60,TRACKING,1,36.141,-2.015,177.18,0.0143,0.0311,0.015,0.0128,0.889,0,29.8,
+0,25.70,TRACKING,1,36.127,-2.016,177.63,0.0152,0.0298,0.028,0.0130,0.891,0,33.5,
+0,25.80,TRACKING,1,36.114,-2.016,178.03,0.0165,0.0296,0.019,0.0128,0.882,0,32.6,
+0,25.90,TRACKING,1,36.102,-2.017,178.40,0.0179,0.0300,0.011,0.0128,0.886,0,32.1,
+0,26.00,TRACKING,1,36.091,-2.018,178.73,0.0212,0.0325,0.020,0.0130,0.878,0,31.8,
+0,26.10,TRACKING,1,36.082,-2.018,179.03,0.0292,0.0326,0.051,0.0124,0.882,0,30.5,
+0,26.20,TRACKING,1,36.073,-2.019,179.29,0.0162,0.0279,0.063,0.0128,0.877,0,32.3,
+0,26.30,TRACKING,1,36.066,-2.019,179.52,0.0156,0.0290,0.060,0.0121,0.891,0,30.6,
+0,26.40,TRACKING,1,36.059,-2.020,179.72,0.0229,0.0284,0.006,0.0119,0.890,0,29.0,
+0,26.50,TRACKING,1,36.054,-2.020,179.89,0.0179,0.0291,0.022,0.0119,0.894,0,28.9,
+0,26.60,TRACKING,1,36.049,-2.020,-179.96,0.0260,0.0313,0.019,0.0115,0.893,0,62.0,
+0,26.70,TRACKING,1,36.045,-2.021,-179.84,0.0194,0.0271,0.036,0.0131,0.883,0,36.9,
+0,26.80,TRACKING,1,36.042,-2.021,-179.73,0.0220,0.0259,0.050,0.0128,0.886,0,36.9,
+0,26.90,TRACKING,1,36.039,-2.021,-179.65,0.0217,0.0287,0.003,0.0129,0.891,0,51.6,
+0,27.00,TRACKING,1,36.037,-2.021,-179.58,0.0223,0.0269,0.029,0.0134,0.891,0,46.8,
+0,27.10,TRACKING,1,36.035,-2.021,-179.53,0.0318,0.0294,0.005,0.0127,0.890,0,64.3,
+0,27.20,TRACKING,1,36.034,-2.021,-179.50,0.0247,0.0252,0.001,0.0128,0.891,0,50.0,
+0,27.30,TRACKING,1,36.033,-2.021,-179.47,0.0278,0.0247,0.002,0.0132,0.895,0,52.1,
+0,27.40,TRACKING,1,36.033,-2.021,-179.46,0.0302,0.0253,0.008,0.0149,0.898,0,53.0,
+0,27.50,TRACKING,1,36.032,-2.021,-179.45,0.0268,0.0280,0.001,0.0140,0.898,0,97.0,
+0,27.60,TRACKING,1,36.032,-2.021,-179.45,0.0234,0.0251,0.030,0.0130,0.897,0,78.8,
+0,27.70,TRACKING,1,36.032,-2.021,-179.45,0.0253,0.0259,0.003,0.0133,0.901,0,63.4,
+0,27.80,TRACKING,1,36.032,-2.021,-179.45,0.0205,0.0243,0.011,0.0136,0.902,0,54.2,
+0,27.90,TRACKING,1,36.032,-2.021,-179.45,0.0181,0.0277,0.008,0.0140,0.904,0,76.6,
+0,28.00,TRACKING,1,36.032,-2.021,-179.44,0.0168,0.0279,0.030,0.0138,0.896,0,58.3,
+0,28.10,TRACKING,1,36.032,-2.021,-179.43,0.0167,0.0264,0.028,0.0133,0.899,0,108.1,
+0,28.20,TRACKING,1,36.031,-2.021,-179.41,0.0134,0.0288,0.065,0.0141,0.896,0,60.0,
+0,28.30,TRACKING,1,36.030,-2.021,-179.38,0.0166,0.0275,0.023,0.0136,0.895,0,76.8,
+0,28.40,TRACKING,1,36.029,-2.021,-179.34,0.0178,0.0290,0.009,0.0143,0.896,0,57.6,
+0,28.50,TRACKING,1,36.027,-2.022,-179.28,0.0209,0.0327,0.018,0.0144,0.893,0,52.4,
+0,28.60,TRACKING,1,36.025,-2.022,-179.21,0.0168,0.0312,0.038,0.0136,0.892,0,56.8,
+0,28.70,TRACKING,1,36.022,-2.022,-179.12,0.0136,0.0284,0.061,0.0126,0.892,0,45.5,
+0,28.80,TRACKING,1,36.018,-2.022,-179.01,0.0198,0.0293,0.027,0.0132,0.893,0,51.6,
+0,28.90,TRACKING,1,36.014,-2.022,-178.92,0.0180,0.0304,0.015,0.0124,0.897,0,54.6,
+0,29.00,TRACKING,1,36.009,-2.023,-178.83,0.0233,0.0278,0.018,0.0123,0.898,0,48.5,
+0,29.10,TRACKING,1,36.003,-2.023,-178.73,0.0318,0.0294,0.052,0.0124,0.898,0,89.9,
+0,29.20,TRACKING,1,35.996,-2.023,-178.60,0.0211,0.0259,0.012,0.0134,0.899,0,56.2,
+0,29.30,TRACKING,1,35.988,-2.024,-178.47,0.0207,0.0248,0.021,0.0124,0.928,0,58.5,
+0,29.40,TRACKING,1,35.979,-2.024,-178.31,0.0257,0.0308,0.010,0.0125,0.933,0,55.1,
+0,29.50,TRACKING,1,35.969,-2.025,-178.13,0.0190,0.0252,0.073,0.0123,0.935,0,55.8,
+0,29.60,TRACKING,1,35.958,-2.026,-177.94,0.0214,0.0267,0.020,0.0127,0.933,0,85.5,
+0,29.70,TRACKING,1,35.945,-2.027,-177.72,0.0235,0.0267,0.060,0.0143,0.932,0,57.2,
+0,29.80,TRACKING,1,35.932,-2.027,-177.47,0.0261,0.0252,0.020,0.0141,0.933,0,48.7,
+0,29.90,TRACKING,1,35.917,-2.028,-177.21,0.0228,0.0279,0.037,0.0142,0.937,0,46.2,
+0,30.00,TRACKING,1,35.900,-2.029,-176.92,0.0258,0.0261,0.007,0.0130,0.935,0,48.0,
+0,30.10,TRACKING,1,35.882,-2.030,-176.60,0.0178,0.0267,0.033,0.0133,0.936,0,41.0,
+0,30.20,TRACKING,1,35.863,-2.031,-176.26,0.0158,0.0251,0.045,0.0154,0.936,0,45.2,
+0,30.30,TRACKING,1,35.842,-2.033,-175.89,0.0182,0.0247,0.045,0.0151,0.937,0,49.4,
+0,30.40,TRACKING,1,35.820,-2.034,-175.46,0.0247,0.0256,0.009,0.0133,0.937,0,45.8,
+0,30.50,TRACKING,1,35.796,-2.036,-174.97,0.0195,0.0244,0.042,0.0136,0.937,0,47.4,
+0,30.60,TRACKING,1,35.770,-2.037,-174.45,0.0182,0.0255,0.008,0.0133,0.938,0,45.4,
+0,30.70,TRACKING,1,35.742,-2.039,-173.90,0.0196,0.0243,0.002,0.0123,0.932,0,38.4,
+0,30.80,TRACKING,1,35.713,-2.042,-173.31,0.0251,0.0289,0.020,0.0138,0.927,0,48.4,
+0,30.90,TRACKING,1,35.683,-2.049,-172.68,0.0355,0.0335,0.003,0.0128,0.928,0,51.1,
+0,31.00,TRACKING,1,35.651,-2.055,-172.02,0.0371,0.0342,0.055,0.0124,0.929,0,46.6,
+0,31.10,TRACKING,1,35.617,-2.062,-171.32,0.0228,0.0226,0.006,0.0152,0.940,0,54.8,
+0,31.20,TRACKING,1,35.581,-2.070,-170.71,0.0402,0.0260,0.078,0.0151,0.936,0,41.4,
+0,31.30,TRACKING,1,35.543,-2.078,-170.34,0.0280,0.0258,0.056,0.0144,0.937,0,37.2,
+0,31.40,TRACKING,1,35.504,-2.086,-169.95,0.0275,0.0250,0.008,0.0140,0.932,0,36.4,
+0,31.50,TRACKING,1,35.462,-2.094,-169.54,0.0311,0.0283,0.014,0.0137,0.936,0,37.1,
+0,31.60,TRACKING,1,35.419,-2.103,-169.11,0.0318,0.0281,0.033,0.0135,0.942,0,33.0,
+0,31.70,TRACKING,1,35.373,-2.113,-168.66,0.0428,0.0277,0.026,0.0136,0.945,0,37.8,
+0,31.80,TRACKING,1,35.326,-2.123,-168.20,0.0262,0.0327,0.134,0.0135,0.947,0,36.0,
+0,31.90,TRACKING,1,35.276,-2.133,-167.80,0.0378,0.0275,0.002,0.0132,0.947,0,38.9,
+0,32.00,TRACKING,1,35.225,-2.145,-167.38,0.0224,0.0277,0.080,0.0131,0.949,0,36.0,
+0,32.10,TRACKING,1,35.172,-2.159,-166.95,0.0273,0.0257,0.043,0.0131,0.950,0,57.6,
+0,32.20,TRACKING,1,35.117,-2.173,-166.67,0.0315,0.0270,0.005,0.0143,0.954,0,38.4,
+0,32.30,TRACKING,1,35.061,-2.189,-166.61,0.0331,0.0295,0.010,0.0139,0.952,0,41.1,
+0,32.40,TRACKING,1,35.002,-2.204,-166.54,0.0290,0.0280,0.016,0.0136,0.947,0,39.7,
+0,32.50,TRACKING,1,34.941,-2.221,-166.48,0.0307,0.0256,0.001,0.0132,0.944,0,36.4,
+0,32.60,TRACKING,1,34.878,-2.237,-166.41,0.0405,0.0252,0.019,0.0133,0.945,0,37.8,
+0,32.70,TRACKING,1,34.813,-2.255,-166.47,0.0474,0.0298,0.049,0.0135,0.939,0,39.4,
+0,32.80,TRACKING,1,34.746,-2.273,-166.79,0.0507,0.0287,0.070,0.0133,0.935,0,57.8,
+0,32.90,TRACKING,1,34.677,-2.289,-167.13,0.0389,0.0265,0.050,0.0145,0.933,0,40.0,
+0,33.00,TRACKING,1,34.605,-2.305,-167.63,0.0441,0.0327,0.036,0.0145,0.933,0,59.4,
+0,33.10,TRACKING,1,34.531,-2.322,-168.19,0.0415,0.0306,0.012,0.0150,0.933,0,61.6,
+0,33.20,TRACKING,1,34.456,-2.339,-168.77,0.0393,0.0314,0.023,0.0138,0.934,0,76.3,
+0,33.30,TRACKING,1,34.378,-2.357,-169.36,0.0390,0.0291,0.013,0.0142,0.936,0,52.5,
+0,33.40,TRACKING,1,34.299,-2.376,-170.35,0.0478,0.0341,0.092,0.0134,0.938,0,102.4,
+0,33.50,TRACKING,1,34.217,-2.390,-171.65,0.0342,0.0298,0.008,0.0142,0.943,0,48.7,
+0,33.60,TRACKING,1,34.132,-2.399,-172.93,0.0376,0.0289,0.013,0.0139,0.938,0,50.2,
+0,33.70,TRACKING,1,34.045,-2.409,-174.15,0.0384,0.0285,0.025,0.0134,0.945,0,51.2,
+0,33.80,TRACKING,1,33.956,-2.418,-175.40,0.0388,0.0281,0.051,0.0135,0.941,0,57.8,
+0,33.90,TRACKING,1,33.865,-2.428,-176.68,0.0418,0.0307,0.052,0.0133,0.943,0,92.5,
+0,34.00,TRACKING,1,33.773,-2.438,-178.57,0.0350,0.0337,0.022,0.0148,0.943,0,60.1,
+0,34.10,TRACKING,1,33.678,-2.435,179.37,0.0351,0.0348,0.023,0.0147,0.940,0,63.6,
+0,34.20,TRACKING,1,33.581,-2.429,177.68,0.0401,0.0316,0.007,0.0145,0.942,0,72.8,
+0,34.30,TRACKING,1,33.483,-2.422,176.10,0.0282,0.0339,0.087,0.0144,0.945,0,84.4,
+0,34.40,TRACKING,1,33.383,-2.416,174.49,0.0337,0.0320,0.019,0.0144,0.945,0,92.7,
+0,34.50,TRACKING,1,33.282,-2.409,172.58,0.0463,0.0339,0.037,0.0159,0.944,0,63.1,
+0,34.60,TRACKING,1,33.180,-2.391,170.39,0.0339,0.0378,0.011,0.0159,0.938,0,64.8,
+0,34.70,TRACKING,1,33.078,-2.367,168.80,0.0285,0.0354,0.033,0.0155,0.946,0,53.1,
+0,34.80,TRACKING,1,32.974,-2.343,167.40,0.0254,0.0314,0.051,0.0157,0.948,0,108.4,
+0,34.90,TRACKING,1,32.869,-2.318,165.99,0.0108,0.0358,0.008,0.0186,0.935,0,104.7,
+0,35.00,TRACKING,1,32.762,-2.293,164.43,0.0112,0.0328,0.121,0.0171,0.940,0,92.9,
+0,35.10,TRACKING,1,32.657,-2.258,162.82,0.0155,0.0411,0.030,0.0163,0.937,0,108.2,
+0,35.20,TRACKING,1,32.551,-2.221,161.96,0.0138,0.0427,0.035,0.0155,0.927,0,97.4,
+0,35.30,TRACKING,1,32.444,-2.183,161.10,0.0146,0.0440,0.025,0.0167,0.945,0,83.0,
+0,35.40,TRACKING,1,32.336,-2.145,160.22,0.0285,0.0432,0.009,0.0162,0.950,0,68.7,
+0,35.50,TRACKING,1,32.227,-2.105,159.33,0.0220,0.0437,0.010,0.0163,0.938,0,89.0,
+0,35.60,TRACKING,1,32.119,-2.061,158.81,0.0202,0.0396,0.014,0.0159,0.944,0,117.1,
+0,35.70,TRACKING,1,32.010,-2.016,158.52,0.0188,0.0422,0.031,0.0170,0.943,0,60.3,
+0,35.80,TRACKING,1,31.900,-1.971,158.22,0.0165,0.0413,0.059,0.0164,0.939,0,56.7,
+0,35.90,TRACKING,1,31.789,-1.926,157.95,0.0187,0.0382,0.002,0.0159,0.939,0,40.9,
+0,36.00,TRACKING,1,31.677,-1.880,157.84,0.0188,0.0457,0.048,0.0151,0.937,0,79.6,
+0,36.10,TRACKING,1,31.565,-1.834,157.96,0.0081,0.0459,0.035,0.0161,0.943,0,40.8,
+0,36.20,TRACKING,1,31.452,-1.787,158.09,0.0006,0.0477,0.057,0.0157,0.938,0,38.2,
+0,36.30,TRACKING,1,31.338,-1.740,158.22,0.0090,0.0435,0.059,0.0148,0.937,0,36.1,
+0,36.40,TRACKING,1,31.224,-1.694,158.47,0.0121,0.0390,0.004,0.0143,0.942,0,57.9,
+0,36.50,TRACKING,1,31.108,-1.649,158.76,0.0028,0.0425,0.065,0.0156,0.932,0,41.8,
+0,36.60,TRACKING,1,30.992,-1.605,159.06,0.0065,0.0377,0.005,0.0143,0.943,0,41.2,
+0,36.70,TRACKING,1,30.875,-1.560,159.36,0.0068,0.0376,0.013,0.0149,0.933,0,37.4,
+0,36.80,TRACKING,1,30.758,-1.515,159.69,0.0058,0.0416,0.007,0.0145,0.935,0,54.6,
+0,36.90,TRACKING,1,30.640,-1.473,159.99,0.0125,0.0510,0.106,0.0167,0.949,0,27.5,
+0,37.00,TRACKING,1,30.521,-1.431,160.21,0.0044,0.0549,0.039,0.0178,0.949,0,30.5,
+0,37.10,TRACKING,1,30.403,-1.389,160.43,0.0139,0.0455,0.084,0.0163,0.944,0,28.5,
+0,37.20,TRACKING,1,30.284,-1.347,160.62,0.0027,0.0495,0.029,0.0159,0.945,0,54.9,
+0,37.30,TRACKING,1,30.165,-1.306,160.73,0.0252,0.0378,0.178,0.0170,0.946,0,26.9,
+0,37.40,TRACKING,1,30.047,-1.265,160.70,0.0147,0.0433,0.023,0.0163,0.948,0,30.6,
+0,37.50,TRACKING,1,29.928,-1.225,160.67,0.0063,0.0525,0.127,0.0155,0.947,0,32.7,
+0,37.60,TRACKING,1,29.809,-1.184,160.63,0.0085,0.0482,0.048,0.0168,0.952,0,48.1,
+0,37.70,TRACKING,1,29.691,-1.143,160.38,0.0130,0.0490,0.009,0.0165,0.953,0,30.2,
+0,37.80,TRACKING,1,29.574,-1.101,160.07,0.0112,0.0492,0.023,0.0161,0.952,0,28.3,
+0,37.90,TRACKING,1,29.457,-1.059,159.76,0.0108,0.0515,0.026,0.0151,0.952,0,28.4,
+0,38.00,TRACKING,1,29.341,-1.017,159.45,0.0074,0.0475,0.024,0.0156,0.956,0,50.0,
+0,38.10,TRACKING,1,29.225,-0.974,158.92,0.0089,0.0504,0.056,0.0159,0.952,0,28.1,
+0,38.20,TRACKING,1,29.112,-0.929,158.37,0.0123,0.0548,0.016,0.0153,0.949,0,31.9,
+0,38.30,DEGRADED,1,28.999,-0.883,157.86,0.0124,0.0518,0.027,0.0150,0.948,1,28.1,1 direction(s) without structure, odometry fills in
+0,38.40,TRACKING,1,28.887,-0.838,157.35,0.0100,0.0507,0.030,0.0149,0.954,0,42.9,
+0,38.50,TRACKING,1,28.775,-0.793,156.74,0.0126,0.0505,0.015,0.0166,0.953,0,26.8,
+0,38.60,TRACKING,1,28.667,-0.744,156.00,0.0106,0.0455,0.015,0.0156,0.952,0,29.8,
+0,38.70,DEGRADED,1,28.559,-0.695,155.42,0.0082,0.0511,0.001,0.0155,0.952,1,29.3,1 direction(s) without structure, odometry fills in
+0,38.80,TRACKING,1,28.453,-0.645,154.84,0.0089,0.0499,0.132,0.0156,0.955,0,48.7,
+0,38.90,TRACKING,1,28.348,-0.597,154.27,0.0069,0.0492,0.054,0.0164,0.949,0,30.8,
+0,39.00,TRACKING,1,28.244,-0.547,153.49,0.0019,0.0513,0.004,0.0163,0.955,0,31.7,
+0,39.10,TRACKING,1,28.143,-0.494,152.86,0.0013,0.0488,0.041,0.0158,0.955,0,28.5,
+0,39.20,TRACKING,1,28.044,-0.442,152.33,0.0132,0.0536,0.100,0.0155,0.958,0,47.0,
+0,39.30,TRACKING,1,27.945,-0.390,151.80,0.0024,0.0550,0.029,0.0160,0.959,0,26.9,
+0,39.40,TRACKING,1,27.848,-0.338,151.20,0.0082,0.0594,0.059,0.0154,0.960,0,28.7,
+0,39.50,TRACKING,1,27.754,-0.286,150.49,0.0106,0.0483,0.048,0.0145,0.959,0,31.1,
+0,39.60,TRACKING,1,27.661,-0.231,150.02,0.0136,0.0530,0.042,0.0137,0.960,0,39.4,
+0,39.70,TRACKING,1,27.571,-0.178,149.60,0.0102,0.0577,0.008,0.0141,0.960,0,22.3,
+0,39.80,TRACKING,1,27.481,-0.125,149.11,0.0172,0.0559,0.014,0.0138,0.959,0,24.6,
+0,39.90,TRACKING,1,27.393,-0.073,148.58,0.0173,0.0541,0.020,0.0137,0.956,0,23.9,

@@ -1,0 +1,6 @@
+states Counter({('TRACKING', True): 69, ('INITIALIZING', False): 24})
+messages [('searching the map', 11), ('31% of the rays pass through walls of the map', 5), ('waiting for the first scan', 4)]
+first usable after 12.9 s | compute ms median 72 max 86 | delay scan->status p95 0.19 s
+map->odom from {'/mapLocalization'} rate 50 Hz, longest gap 0.023 s, lead median 0.20 s
+~pose: n 69 median 0.011 p95 0.020 max 0.028 m
+TF map->base_link: n 56 median 0.025 p95 0.056 max 0.073 m

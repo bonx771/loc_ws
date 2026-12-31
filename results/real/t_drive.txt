@@ -1,0 +1,22 @@
+Note: Google Test filter = Drive.TracksW*:Drive.*Jump
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from Drive
+[ RUN      ] Drive.TracksWithinCentimetres
+unknown file: Failure
+C++ exception with description "BatchFixedLagSmoother::marginalCovariance not implemented" thrown in the test body.
+[  FAILED  ] Drive.TracksWithinCentimetres (11005 ms)
+[ RUN      ] Drive.SurvivesAFourMetreJump
+unknown file: Failure
+C++ exception with description "BatchFixedLagSmoother::marginalCovariance not implemented" thrown in the test body.
+[  FAILED  ] Drive.SurvivesAFourMetreJump (7519 ms)
+[----------] 2 tests from Drive (18524 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (18524 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 2 tests, listed below:
+[  FAILED  ] Drive.TracksWithinCentimetres
+[  FAILED  ] Drive.SurvivesAFourMetreJump
+
+ 2 FAILED TESTS

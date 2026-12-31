@@ -1,0 +1,6 @@
+[0m[INFO] [1798620828.462943742]: Opening /home/cuong/loc_ws/bags/run3/data_2026-12-30-14-50-37_1.bag[0m
+Waiting 0.2 seconds after advertising topics... done.
+
+Hit space to toggle paused, or 's' to step.
+
+Done.

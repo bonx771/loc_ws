@@ -1,0 +1,5 @@
+[33m[WARN] [1798621518.455186615, 1798617043.483185094]: Not localized: the best place matches only 24%.[0m
+[33m[WARN] [1798621524.353041171, 1798617049.381195204]: Not localized: the best place matches only 35%.[0m
+[33m[WARN] [1798621530.762921767, 1798617055.794026022]: Not localized: the best place matches only 29%.[0m
+[33m[WARN] [1798621536.592892785, 1798617061.622056521]: Not localized: the best place matches only 26%.[0m
+[0m[INFO] [1798621510.168341443]: mapLocalization: 705579 surfaces from the cache /home/cuong/loc_ws/maps/campus_010.bin, 1581 m2 to stand on. Inputs: LiDAR, IMU.[0m

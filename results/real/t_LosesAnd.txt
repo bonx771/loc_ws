@@ -1,0 +1,17 @@
+Note: Google Test filter = Drive.LosesAnd*
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Drive
+[ RUN      ] Drive.LosesAndFindsItselfAgain
+unknown file: Failure
+C++ exception with description "BatchFixedLagSmoother::marginalCovariance not implemented" thrown in the test body.
+[  FAILED  ] Drive.LosesAndFindsItselfAgain (22993 ms)
+[----------] 1 test from Drive (22993 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (22993 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Drive.LosesAndFindsItselfAgain
+
+ 1 FAILED TEST

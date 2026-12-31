@@ -1,0 +1,29 @@
+Note: Google Test filter = Map.*:Search.*:Clock.*
+[==========] Running 7 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from Map
+[ RUN      ] Map.GroundNormalsAndPlaces
+[       OK ] Map.GroundNormalsAndPlaces (3915 ms)
+[----------] 1 test from Map (3915 ms total)
+
+[----------] 5 tests from Search
+[ RUN      ] Search.FindsAnyPlaceAndHeadingWithoutAGuess
+[       OK ] Search.FindsAnyPlaceAndHeadingWithoutAGuess (19027 ms)
+[ RUN      ] Search.ObjectsThatAreNotOnTheMap
+[       OK ] Search.ObjectsThatAreNotOnTheMap (1641 ms)
+[ RUN      ] Search.RefusesSymmetricSurroundings
+[       OK ] Search.RefusesSymmetricSurroundings (5290 ms)
+[ RUN      ] Search.RefusesCorridorAndOpenField
+[       OK ] Search.RefusesCorridorAndOpenField (7696 ms)
+[ RUN      ] Search.RefusesAPlaceOutsideOfTheMap
+[       OK ] Search.RefusesAPlaceOutsideOfTheMap (9714 ms)
+[----------] 5 tests from Search (43368 ms total)
+
+[----------] 1 test from Clock
+[ RUN      ] Clock.EvensOutTheTimesOfTheImu
+[       OK ] Clock.EvensOutTheTimesOfTheImu (0 ms)
+[----------] 1 test from Clock (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 3 test suites ran. (47284 ms total)
+[  PASSED  ] 7 tests.

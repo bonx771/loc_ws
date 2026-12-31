@@ -1,0 +1,34 @@
+chưa nhận được trạng thái: mapLocalization đã chạy chưa, LiDAR và IMU có dữ liệu chưa?
+chưa nhận được trạng thái: mapLocalization đã chạy chưa, LiDAR và IMU có dữ liệu chưa?
+chưa nhận được trạng thái: mapLocalization đã chạy chưa, LiDAR và IMU có dữ liệu chưa?
+chưa nhận được trạng thái: mapLocalization đã chạy chưa, LiDAR và IMU có dữ liệu chưa?
+INITIALIZING  | waiting for the first scan
+INITIALIZING  | waiting for the first scan
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | the best place matches only 24%
+INITIALIZING  | the best place matches only 24%
+INITIALIZING  | the best place matches only 24%
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | the best place matches only 35%
+INITIALIZING  | the best place matches only 35%
+INITIALIZING  | the best place matches only 35%
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | the best place matches only 29%
+INITIALIZING  | the best place matches only 29%
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | the best place matches only 26%
+INITIALIZING  | the best place matches only 26%
+INITIALIZING  | the best place matches only 26%
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
+INITIALIZING  | searching the map
